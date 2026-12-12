@@ -225,7 +225,7 @@ const ChatBot = ({ onClose }) => {
       </div>
 
       {/* ── Input ── */}
-      <ChatInput onSendMessage={sendMessage} isSending={isLoading} />
+      
     </div>
   );
 };
